@@ -1,0 +1,31 @@
+{
+  "name": "orangehrm-playwright-ts",
+  "version": "1.0.0",
+  "description": "OrangeHRM Automation Framework – Playwright + TypeScript + POM",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:login": "npx playwright test tests/01-login.spec.ts",
+    "test:dashboard": "npx playwright test tests/02-dashboard.spec.ts",
+    "test:admin": "npx playwright test tests/03-admin.spec.ts",
+    "test:pim": "npx playwright test tests/04-pim.spec.ts",
+    "test:leave": "npx playwright test tests/05-leave.spec.ts",
+    "test:recruitment": "npx playwright test tests/06-recruitment.spec.ts",
+    "test:time": "npx playwright test tests/07-time.spec.ts",
+    "test:myinfo": "npx playwright test tests/08-myinfo.spec.ts",
+    "report": "npx playwright show-report",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.14.2",
+    "typescript": "^5.4.5",
+    "@faker-js/faker": "^8.4.1"
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+
+# Playwright outputs
+reports/html-report/
+reports/test-results/
+reports/screenshots/
+playwright-report/
+test-results/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
